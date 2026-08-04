@@ -33,7 +33,7 @@
 
 <div align="center">
 
-![NoLucas's GitHub stats](https://github-readme-stats.vercel.app/api?username=NoLucas&show_icons=true&theme=default&hide_border=true)
+![NoLucas's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=NoLucas&show_icons=true&theme=default&hide_border=true)
 
 ![Streak](https://streak-stats.demolab.com/?user=NoLucas&hide_border=true)
 
