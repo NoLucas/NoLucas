@@ -35,7 +35,7 @@ A developer who loves turning ideas into **working agents**.
 
 ![NoLucas's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=NoLucas&show_icons=true&theme=default&hide_border=true)
 
-![Streak](https://streak-stats.demolab.com/?user=NoLucas&hide_border=true)
+
 
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=NoLucas&theme=tokyo-night&hide_border=true)
 
