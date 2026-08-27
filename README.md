@@ -4,8 +4,6 @@
 
 A developer who loves turning ideas into **working agents**.
 
-![Profile Views](https://komarev.com/ghpvc/?username=NoLucas&color=blue&style=flat-square)
-![Followers](https://img.shields.io/github/followers/NoLucas?style=flat-square&label=Followers)
 ![Stars](https://img.shields.io/github/stars/NoLucas?style=flat-square&label=Stars)
 
 </div>
