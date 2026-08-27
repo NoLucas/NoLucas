@@ -26,15 +26,3 @@ A developer who loves turning ideas into **working agents**.
 - **[UP_Simple_LangGraph](https://github.com/NoLucas/UP_Simple_LangGraph)** / **[Code_Simple_LangGraph](https://github.com/NoLucas/Code_Simple_LangGraph)** — Practice projects for building LangGraph fundamentals
 
 
-### 📊 Activity
-
-<div align="center">
-
-![NoLucas's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=NoLucas&show_icons=true&theme=default&hide_border=true)
-
-
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=NoLucas&theme=tokyo-night&hide_border=true)
-
-</div>
-
