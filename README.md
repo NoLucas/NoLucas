@@ -19,10 +19,3 @@ A developer who loves turning ideas into **working agents**.
 - 🎬 Recently built a tool that turns a script into a YouTube cut timeline and image prompts.
 - 🌱 Currently exploring how to combine multiple agents (ensemble) beyond a single-agent setup.
 
-### 🚀 Featured Projects
-
-- **[Gpt_Prompt_generator_for_youtube](https://github.com/NoLucas/Gpt_Prompt_generator_for_youtube)** — Analyzes a script to auto-generate YouTube cut timelines and image prompts
-- **[Ensemble_type_LangGraph_agent](https://github.com/NoLucas/Ensemble_type_LangGraph_agent)** — An experiment combining multiple agents in an ensemble with LangGraph
-- **[UP_Simple_LangGraph](https://github.com/NoLucas/UP_Simple_LangGraph)** / **[Code_Simple_LangGraph](https://github.com/NoLucas/Code_Simple_LangGraph)** — Practice projects for building LangGraph fundamentals
-
-
