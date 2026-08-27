@@ -1,20 +1,27 @@
-```markdown
-# Hi, I'm JIN 👋
+Hi, I'm JIN 👋
 
-I build practical AI agents and automation tools that turn complex workflows into systems people can actually use.
+I build local-first AI agent systems that turn complex workflows into reliable, repeatable tools.
 
-My work sits at the intersection of **agent orchestration**, **local-first tooling**, and **product development**. I enjoy breaking messy tasks into clear steps, connecting tools through reliable handoffs, and shipping the result as a working application—not just a demo.
+Currently focused on:
 
-- 🤖 Building LangGraph-based tool-using and multi-agent workflows
-- 🎬 Automating short-form video production, from scripts and cut plans to local rendering
-- 🧪 Exploring parallel execution, voting ensembles, TDD, and human-in-the-loop control
-- 🛠️ Working mainly with Python, TypeScript/JavaScript, FFmpeg, Streamlit, and Supabase
-- 🌱 Currently focused on reliable agent collaboration and privacy-conscious, local-first AI systems
+- Agent orchestration with LangGraph
+- Human-in-the-loop automation and reliable handoffs
+- Local AI workflows for creative production
 
-## Selected Work
+## Featured Projects
 
-- [**Grok Crew**](https://github.com/NoLucas/Grok-Crew) — A local-first production desk where people and same-PC AI agents can plan, render, review, and hand off short-form video work.
-- [**Ensemble LangGraph Agent**](https://github.com/NoLucas/Ensemble_type_LangGraph_agent) — A GitHub review and learning agent using parallel tool execution and a voting ensemble.
-- [**YouTube Prompt Generator**](https://github.com/NoLucas/Gpt_Prompt_generator_for_youtube) — Turns a script into reusable image prompts, visual assets, and an editing timeline.
+### [Grok Crew](https://github.com/NoLucas/Grok-Crew)
 
-> I like finding the messy handoffs in real work—and turning them into visible, testable, repeatable workflows.
+A local-first workspace where people and AI agents plan, render, review, and hand off short-form video work.
+
+`TypeScript` · `Python` · `FFmpeg` · `Local-first`
+
+### [Ensemble LangGraph Agent](https://github.com/NoLucas/Ensemble_type_LangGraph_agent)
+
+A GitHub review and learning agent built with parallel tool execution and deterministic voting.
+
+`Python` · `LangGraph` · `TDD` · `Multi-agent`
+
+---
+
+I enjoy turning messy handoffs into clear systems that can be tested, repeated, and improved.
