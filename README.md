@@ -9,11 +9,11 @@ Currently working on xlightCAD_engine and associated projects. Browse [my reposi
 
 ### Projects
 
-**xlightCAD_engine** - Rust-based, NX-class CAD engine - 2026-12-04
+**xlightCAD_engine** - Rust-based, NX-class CAD engine - 2026-11-29 ~
 
-**xlight** - MCP server delivering space engineering research - 2026-12-03
+**xlight** - MCP server delivering space engineering research - 2026-11-21 ~
 
-**Pawlooks_albumapp** - Dart-based, Pet photo album app - 2026-11-21
+**Pawlooks_albumapp** - Dart-based, Pet photo album app - 2026-10-27 ~
 
 </td>
 <td valign="top" width="33%">
