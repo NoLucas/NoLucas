@@ -43,13 +43,9 @@ More on [GitHub](https://github.com/NoLucas?tab=repositories)
 </td>
 <td valign="top" width="33%">
 
-### Recent commits
+### Languages
 
-<!-- commits starts -->
-_No recent commits_
-<!-- commits ends -->
-
-More on [my activity](https://github.com/NoLucas)
+<img alt="Rust, Dart, Flutter, Python, JavaScript, Bash" src="https://skillicons.dev/icons?i=rust,dart,flutter,python,js,bash&perline=3">
 
 </td>
 </tr>
