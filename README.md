@@ -25,6 +25,8 @@
 
 [REA-for-Claude](https://github.com/NoLucas/REA-for-Claude) - 2026-12-04
 
+[labeling-ops](https://github.com/NoLucas/labeling-ops) - 2026-09-22
+
 [Grok-Crew](https://github.com/NoLucas/Grok-Crew) - 2026-08-30
 
 [Grok-crew-test](https://github.com/NoLucas/Grok-crew-test) - 2026-08-30
@@ -34,8 +36,6 @@
 [SellFinder](https://github.com/NoLucas/SellFinder) - 2026-08-17
 
 [Gpt_Prompt_generator_for_youtube](https://github.com/NoLucas/Gpt_Prompt_generator_for_youtube) - 2026-08-05
-
-[UP_Simple_LangGraph](https://github.com/NoLucas/UP_Simple_LangGraph) - 2026-08-03
 <!-- repos ends -->
 
 More on [GitHub](https://github.com/NoLucas?tab=repositories)
