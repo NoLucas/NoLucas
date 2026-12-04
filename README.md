@@ -7,15 +7,13 @@ Currently working on [REA for Claude](https://github.com/NoLucas/REA-for-Claude)
 <tr>
 <td valign="top" width="33%">
 
-### Recent releases
+### Projects
 
-<!-- releases starts -->
-[Grok-crew-test v1.0.22](https://github.com/NoLucas/Grok-crew-test/releases/tag/v1.0.22) - 2026-08-30
+**xlightCAD_engine** - Rust-based, NX-class CAD engine - 2026-12-04
 
-[Grok-Crew v1.0.22](https://github.com/NoLucas/Grok-Crew/releases/tag/v1.0.22) - 2026-08-30
-<!-- releases ends -->
+**xlight** - MCP server delivering space engineering research - 2026-12-03
 
-More [recent releases](https://github.com/NoLucas?tab=repositories&sort=updated)
+**Pawlooks_albumapp** - Pet photo album app - 2026-11-21
 
 </td>
 <td valign="top" width="33%">
