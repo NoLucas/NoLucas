@@ -51,5 +51,5 @@ More on [GitHub](https://github.com/NoLucas?tab=repositories)
 </tr>
 </table>
 
-[How this works](https://github.com/NoLucas/REA-for-Claude/tree/main) ·
+
 <a href="https://github.com/NoLucas/NoLucas/actions/workflows/build.yml"><img align="right" alt="Build README" src="https://github.com/NoLucas/NoLucas/actions/workflows/build.yml/badge.svg"></a>
