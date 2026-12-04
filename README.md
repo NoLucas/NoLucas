@@ -1,7 +1,7 @@
 <!-- 이 파일은 build_readme.py 가 자동으로 갱신합니다. 표 안쪽(마커 사이)을 직접 고치지 마세요. -->
 **NoLucas** / README.md
 
-Currently working on xlightCAD_engine and associated projects.
+
 
 <table>
 <tr>
