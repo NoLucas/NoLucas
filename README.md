@@ -45,7 +45,7 @@ More on [GitHub](https://github.com/NoLucas?tab=repositories)
 
 ### Languages
 
-<img alt="Rust, Dart, Flutter, Python, JavaScript, Bash" src="https://skillicons.dev/icons?i=rust,dart,flutter,python,js,bash&perline=3">
+<img alt="Dart, Flutter, Python, HTML, TypeScript, Rust, Java, JavaScript, Kotlin, Swift, CSS, PostgreSQL, PowerShell, C++, Bash, Docker, CMake, Ruby" src="https://skillicons.dev/icons?i=dart,flutter,python,html,ts,rust,java,js,kotlin,swift,css,postgres,powershell,cpp,bash,docker,cmake,ruby&perline=6">
 
 </td>
 </tr>
