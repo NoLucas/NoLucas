@@ -13,7 +13,7 @@ Currently working on [REA for Claude](https://github.com/NoLucas/REA-for-Claude)
 
 **xlight** - MCP server delivering space engineering research - 2026-12-03
 
-**Pawlooks_albumapp** - Pet photo album app - 2026-11-21
+**Pawlooks_albumapp** - Dart-based, Pet photo album app - 2026-11-21
 
 </td>
 <td valign="top" width="33%">
