@@ -11,7 +11,7 @@
 
 **xlightCAD_engine** - Rust-based, NX-class CAD engine - 2026-11-29 ~
 
-**xlight** - MCP server delivering space engineering research - 2026-11-21 ~
+**xlightmagazine.com** - MCP server delivering space engineering research - 2026-11-21 ~
 
 **Pawlooks_albumapp** - Dart-based, Pet photo album app - 2026-10-27 ~
 
