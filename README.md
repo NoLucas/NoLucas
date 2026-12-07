@@ -20,7 +20,7 @@
 ### Recently updated
 
 <!-- repos starts -->
-[NoLucas](https://github.com/NoLucas/NoLucas) - 2026-12-04
+[NoLucas](https://github.com/NoLucas/NoLucas) - 2026-12-07
 
 [REA-for-Claude](https://github.com/NoLucas/REA-for-Claude) - 2026-12-04
 
