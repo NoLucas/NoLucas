@@ -20,6 +20,8 @@
 ### Recently updated
 
 <!-- repos starts -->
+[Zeropart-demo](https://github.com/NoLucas/Zeropart-demo) - 2026-12-16
+
 [NoLucas](https://github.com/NoLucas/NoLucas) - 2026-12-07
 
 [REA-for-Claude](https://github.com/NoLucas/REA-for-Claude) - 2026-12-04
@@ -33,8 +35,6 @@
 [problem_solv_exp1](https://github.com/NoLucas/problem_solv_exp1) - 2026-08-27
 
 [SellFinder](https://github.com/NoLucas/SellFinder) - 2026-08-17
-
-[Gpt_Prompt_generator_for_youtube](https://github.com/NoLucas/Gpt_Prompt_generator_for_youtube) - 2026-08-05
 <!-- repos ends -->
 
 More on [GitHub](https://github.com/NoLucas?tab=repositories)
