@@ -28,13 +28,9 @@
 
 [Grok-Crew](https://github.com/NoLucas/Grok-Crew) - 2026-08-30
 
-[Grok-crew-test](https://github.com/NoLucas/Grok-crew-test) - 2026-08-30
+[Ensemble_type_LangGraph_agent](https://github.com/NoLucas/Ensemble_type_LangGraph_agent) - 2026-07-29
 
-[problem_solv_exp1](https://github.com/NoLucas/problem_solv_exp1) - 2026-08-27
-
-[SellFinder](https://github.com/NoLucas/SellFinder) - 2026-08-17
-
-[Gpt_Prompt_generator_for_youtube](https://github.com/NoLucas/Gpt_Prompt_generator_for_youtube) - 2026-08-05
+[Random_q_generator](https://github.com/NoLucas/Random_q_generator) - 2026-07-21
 <!-- repos ends -->
 
 More on [GitHub](https://github.com/NoLucas?tab=repositories)
