@@ -20,9 +20,9 @@
 ### Recently updated
 
 <!-- repos starts -->
-[Agent_UI_MIX](https://github.com/NoLucas/Agent_UI_MIX) - 2026-12-30
+[NoLucas](https://github.com/NoLucas/NoLucas) - 2026-12-30
 
-[NoLucas](https://github.com/NoLucas/NoLucas) - 2026-12-29
+[Agent_UI_MIX](https://github.com/NoLucas/Agent_UI_MIX) - 2026-12-30
 
 [REA-for-Claude](https://github.com/NoLucas/REA-for-Claude) - 2026-12-04
 
